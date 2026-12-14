@@ -36,8 +36,8 @@
   <main>
     <p class="meta">AminoPin</p>
     <h1>Privacy policy</h1>
-    <p class="lede">Last updated 10 October 2026.</p>
-    <p>AminoPin is a personal log and a calculator for numbers you type in. It is not a medical device and it does not choose a dose. This page is the privacy policy. It explains what AminoPin stores, where, and who can see it. The <a href="terms/">terms of use</a> cover what the app is, who may use it, subscriptions, and liability.</p>
+    <p class="lede">Last updated 14 December 2026.</p>
+    <p>AminoPin is a personal log and a calculator for numbers you type in. It is not a medical device and it does not choose a dose. This policy covers AminoPin through version 1.3. Earlier versions may not include all the features described here. It explains what AminoPin stores, where, and who can see it. The <a href="terms/">terms of use</a> cover what the app is, who may use it, subscriptions, and liability.</p>
 
     <section>
       <h2>Who is responsible</h2>
@@ -52,16 +52,39 @@
         <li>Doses, injection sites, and the time you log them</li>
         <li>Schedules, reminders, and names of pills or supplements you add</li>
         <li>Calculator inputs, such as vial amount, bacteriostatic water, and a dose you enter</li>
+        <li>Body weight, tape measurements, and the water, protein, and calories you log</li>
+        <li>Workout routines, exercise settings and workouts you log</li>
+        <li>Journal entries, including notes and side effects you record</li>
+        <li>Progress photos, and pictures or files of lab reports that you attach to a record in Storage</li>
         <li>Appearance choices and other settings</li>
       </ul>
-      <p>That information is stored on your iPhone, in the app’s local database, inside the app’s own storage. You own what you type. You give the app permission to store it on the device, and in iCloud if you turn that on, only so the app can show it back to you. AminoPin does not require an account. The developer does not have a server that receives your library, and does not use your library to train a model or to advertise.</p>
+      <p>That information is stored on your iPhone, in the app’s local database and files, inside the app’s own storage. You own what you type. You give the app permission to store it on the device, and in iCloud if you turn that on, only so the app can show it back to you. AminoPin does not require an account. The developer does not have a server that receives your library, and does not use your library to train a model or to advertise.</p>
     <p>Reminders are local notifications scheduled on the phone. They are not remote pushes, and the developer does not receive them. Settings can hide the peptide and dose from every reminder, or turn reminders off.</p>
     </section>
 
     <section>
+      <h2>Apple Health (HealthKit)</h2>
+      <p>Starting in version 1.3, you can choose to connect AminoPin to Apple Health through HealthKit. You can use AminoPin without connecting. iOS asks for permission for the data types you select. You can review or revoke access in the Health app or iPhone Settings.</p>
+      <p><strong>Reading body weight.</strong> If you enable Connect Apple Health on the Weight page and grant read access, AminoPin can display weights from Health alongside your own entries and use them to calculate loads for bodyweight exercises in Workout. Body weight is the only type AminoPin requests permission to read. These readings stay in memory and are excluded from the AminoPin library, backups, reports and exports.</p>
+      <p><strong>Saving entries to Health.</strong> You can independently enable body weight, waist circumference, water, dietary protein and dietary energy (calories) in Settings. Each starts off. You can also choose whether to save earlier entries. AminoPin saves the entries you make for the types you enable and authorize. It does not send workouts, medications, doses, injections or readings imported from Health to Health.</p>
+      <p><strong>Edits and deletion.</strong> AminoPin uses record identifiers to find and manage samples it wrote. Updating a sample requires both the corresponding switch and permission to write that type. If you delete an entry or reset the app, AminoPin attempts to remove its matching samples from Health. This can take time or fail if access is unavailable. AminoPin may retry a pending removal even after you turn off the switch. You can review and delete remaining samples in Health.</p>
+      <p><strong>Restoring a backup.</strong> A backup can restore your choices about saving entries to Health. It cannot grant iOS permissions. After a restore, AminoPin may update its own samples for changed entries or remove samples for entries that the restore removed.</p>
+      <p>Apple Health manages its own copies under your Health settings. The developer does not receive your Health data or use it for advertising, marketing or analytics.</p>
+    </section>
+
+    <section>
+      <h2>Camera and photos</h2>
+      <p><strong>Camera.</strong> AminoPin opens the camera only when you tap a button to take a photo, for a progress photo or for a lab report. If you refuse camera permission, the rest of the app still works.</p>
+      <p><strong>Choosing photos.</strong> When you choose a photo from your library, you use Apple’s photo picker. AminoPin receives only the pictures you pick. It does not have access to the rest of your library. You can also attach a PDF or an image file from the Files app to a lab report in Storage.</p>
+      <p><strong>Saving to Photos.</strong> AminoPin asks for add-only permission to your photo library, and only when you tap Save to Photos on a progress-photo collage. With add-only permission the app can put the picture in your library but cannot read anything in it.</p>
+      <p><strong>Where they are kept.</strong> Progress photos and lab report pictures and files stay in the app’s own storage on your iPhone, as files the app can show back to you. A usage report that includes progress photos is made on the phone and goes only where you send it from the share sheet. Photos are not sent to the developer.</p>
+    </section>
+
+    <section>
       <h2>iCloud</h2>
-      <p>If you turn on the iCloud folder, AminoPin writes a file named AminoPin Library.json in a folder named AminoPin in your iCloud Drive. If an older file named Vial Library.json is already there, the app can still read it. Apple stores that file in your iCloud account under Apple’s terms. Another device signed into the same Apple ID can read it. You can turn the folder off in Settings. You can also delete the file in the Files app. The developer cannot read your iCloud Drive.</p>
-    <p>Apple is the only other party that can hold a copy, and only when you turn iCloud on. Apple’s own privacy policy applies to that copy. AminoPin does not give your library to any other company, and it does not ask anyone else to use it for their own purposes. Apple, not the developer, is responsible for iCloud itself, including outages, sync delays, and Apple ID security.</p>
+      <p>The first time you use the app it asks whether to keep an iCloud backup, and you can change that choice in Settings at any time. If the backup is on, AminoPin writes a file named AminoPin Library.json in a folder named AminoPin in your iCloud Drive. That file includes the records you enter, such as doses, schedules, journal entries, body measurements, weight, water, protein, calories, workout routines and workout history. It can also include app settings. It excludes weight readings imported from Health, progress photos and lab report files. If an older file named Vial Library.json is already there, the app can still read it. Apple stores that file in your iCloud account under Apple’s terms. Another device signed into the same Apple ID can read it. You can turn the backup off in Settings. You can also delete the file in the Files app. The developer cannot read your iCloud Drive.</p>
+      <p>Two more choices are off until you make them, and they work only while the iCloud backup is on: one backs up progress photos (AminoPin asks the first time you add one, and the switch is in Settings), the other, in Settings, backs up lab report pictures and files. Each copies those files to its own folder beside the backup file in your iCloud Drive, where you can see them in the Files app. Resetting all app data removes those copies from iCloud, and turning the progress-photo switch off asks whether to remove its copies too.</p>
+    <p>If you enable iCloud backup, Apple stores the copy in your iCloud account. Apple’s own privacy policy applies to that copy. AminoPin does not give your library to any other company, and it does not ask anyone else to use it for their own purposes. Apple, not the developer, is responsible for iCloud itself, including outages, sync delays, and Apple ID security.</p>
     </section>
 
     <section>
@@ -81,7 +104,9 @@
         <li>No account and no sign-in with the developer</li>
         <li>No advertising and no sale or rental of your information</li>
         <li>No analytics or tracking SDKs, and the privacy manifest reports no tracking</li>
-        <li>No Apple Health access</li>
+        <li>No Apple Health access unless you switch it on, and then only as described in the Apple Health section above</li>
+        <li>No developer server receives your library. Purchases go through Apple, the optional backup goes to your own iCloud, and links you tap open in Safari</li>
+        <li>No access to your photo library beyond the pictures you pick and the add-only saves you ask for</li>
         <li>No sale of peptides, medicines, or supplies</li>
       </ul>
     </section>
@@ -98,7 +123,7 @@
 
     <section>
       <h2>How to delete your information</h2>
-      <p>The library stays on the iPhone until you delete it. In the app, Settings includes Reset all app data. That deletes the library stored in AminoPin on that iPhone, and clears pending reminders. It does not delete the iCloud Drive file. Delete AminoPin Library.json, and Vial Library.json if it is still there, yourself in Files if you no longer want the copy in iCloud. Turning off the iCloud folder stops new copies. Refusing notification permission stops reminders. Uninstalling the app removes the on-phone library. A device backup may still contain an older copy until you delete that backup.</p>
+      <p>The library stays on the iPhone until you delete it. In the app, Settings includes Reset all app data. That deletes the library stored in AminoPin on that iPhone, including progress photos and lab report files, and clears pending reminders. If you backed up progress photos or lab report files to iCloud, their copies there are removed too. With the iCloud backup on, the backup file is replaced by an empty one, and the old backup stays in the same iCloud Drive folder as a dated copy. Delete AminoPin Library.json, Vial Library.json if it is still there, and the dated copies yourself in Files if you no longer want them in iCloud. If you used Apple Health, check the Health app for remaining records after a reset or restore. The Apple Health section above explains which records AminoPin can change or remove. Turning off the iCloud folder stops new copies. Refusing notification permission stops reminders. Uninstalling the app removes the on-phone library. A device backup may still contain an older copy until you delete that backup.</p>
     </section>
 
     <section>
